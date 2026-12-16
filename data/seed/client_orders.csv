@@ -1,0 +1,2 @@
+client_order_id,received_ts,account_id,client,symbol,side,qty,desk,handling_trader,instructions,first_child_ts,completed_ts,parent_order_id
+CO-2026-1214-017,2026-12-14 10:14:02.000,CLI-6001,Northern Plains Teachers' Retirement System,TRLW,BUY,400000,Equities sales trading,T03,"Work over the morning, limit 48.00, participate up to 15% of volume",2026-12-14 10:15:30.000,2026-12-14 11:40:00.000,P-CLI6001-01

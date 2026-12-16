@@ -1,0 +1,17 @@
+[project]
+name = "trade-surveillance-agent"
+version = "0.1.0"
+description = "Trade surveillance agent: spoofing, wash trade, front-running, marking-the-close and insider-dealing alerts, investigated by Claude and decided by a person (synthetic data)"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.2", "anthropic>=0.80", "pandas>=2.0", "streamlit>=1.40"]
+
+[project.scripts]
+surv = "surv.cli:main"
+surv-server = "surv.server:main"
+surv-agent = "surv.agent:main"
+
+[tool.setuptools]
+packages = ["surv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

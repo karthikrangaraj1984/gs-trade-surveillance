@@ -1,0 +1,5 @@
+date,account_id,trader_id,rule,outcome
+2026-09-18,PROP-EQ-07,T07,Spoofing / layering,Closed: trader reminded of order-placement policy by desk head
+2026-11-03,PROP-EQ-07,T07,Spoofing / layering,Closed: no further action (insufficient evidence)
+2026-10-22,MM-OLM-02,T12,High order-to-trade ratio,"Closed: false positive, registered market-making activity"
+2026-08-12,IDX-3310,,Marking the close,"Closed: false positive, index rebalance trade"

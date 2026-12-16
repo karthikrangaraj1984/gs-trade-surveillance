@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "trade-surveillance-agent": {
+      "command": "C:/path/to/gs-trade-surveillance/.venv/Scripts/python.exe",
+      "args": ["-m", "surv.server"],
+      "cwd": "C:/path/to/gs-trade-surveillance",
+      "env": { "SURV_DB": "C:/path/to/gs-trade-surveillance/data/surv_cases.sqlite" }
+    }
+  }
+}
