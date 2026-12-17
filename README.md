@@ -10,6 +10,17 @@ A working demo of an AI agent for markets compliance. A rules engine scans a day
 | **Claude agent** (`python -m surv.agent`) | A command-line analyst that investigates alerts and drafts reviews |
 | **MCP server** (`python -m surv.server`) | The same tools in Claude Desktop or Claude Code. Reviews it drafts appear on the web app's Decisions page |
 
+## Demo video
+
+[**Watch the 5-minute demo**](docs/demo.mp4) ([subtitles](docs/demo.srt)). It covers the workflow, the five rules, the evidence charts, two live Claude investigations and the two-person reporting step.
+
+## Architecture
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/architecture-dark.png">
+  <img alt="Architecture: synthetic trading day, rules engine, shared tool layer, front ends (Claude agent, Streamlit app, MCP server), alert reviews and audit trail, and the named human reviewer" src="docs/architecture.png">
+</picture>
+
 ## Why an agent, and not just rules
 
 Surveillance rules are built to over-catch, and most alerts they raise are false positives. A market maker cancels thousands of quotes a day. An index fund buys heavily at the close on a rebalance date. A new client's adviser buys a model portfolio that happens to include a takeover target. The rules can't tell these apart from manipulation, so analysts spend their day pulling the same evidence for each alert.
@@ -143,6 +154,7 @@ surv/
   server.py       MCP server
   cli.py          command line
 app.py            Streamlit web app
+docs/             architecture diagram and demo video
 tests/            pytest, including a scripted stand-in for Claude so the suite needs no API key
 ```
 
